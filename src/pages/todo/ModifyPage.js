@@ -1,0 +1,27 @@
+import { useNavigate, useParams } from "react-router-dom";
+import ModifyComponent from "../../components/todo/ModifyComponent";
+
+const ModifyPage = () =>{
+
+    const { tno } = useParams();
+
+    // const navigate = useNavigate();
+
+    // const moveToRead=()=>{
+    //     navigate({pathname:`/todo/read/${tno}`})
+    // }
+
+    // const moveToList=()=>{
+    //     navigate({pathname:`/todo/list`})
+    // }
+    return(
+        <div>
+            <div className="text-3xl font-extrabold">
+                Todo Modify Page 
+            </div>
+
+            <ModifyComponent tno={tno}/>
+        </div>
+    );
+}
+export default ModifyPage;
