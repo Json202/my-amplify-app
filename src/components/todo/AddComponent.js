@@ -34,7 +34,7 @@ const AddComponet = () => {
 
     const closeModal = () =>{
         setResult(null)
-        moveToList();0
+        moveToList();
     }
     return (
         <div className="border-2 border-sky-200 mt-10 m-2 p-4">
